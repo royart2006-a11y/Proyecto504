@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "4gsHeRbrqi8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Roy Flores\\RiderProjects\\Proyecto504\\Proyecto504\\Proyecto504.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Roy Flores\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.7\\microsoft.aspnetcore.openapi.10.0.7.nupkg.sha512",
+    "C:\\Users\\Roy Flores\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
